@@ -44,9 +44,9 @@ Token IDs are converted into dense numerical vectors using an embedding matrix.
 
 If the vocabulary size is V and the embedding dimension is d, the embedding matrix has dimensions:
 
-\[
+$$
 E \in \mathbb{R}^{V \times d}
-\]
+$$
 
 Each token ID retrieves its corresponding embedding vector.
 
@@ -58,9 +58,9 @@ Self-attention does not inherently encode the order of tokens. Therefore, Transf
 
 In a standard additive positional embedding approach:
 
-\[
+$$
 X = E_{\text{token}} + E_{\text{position}}
-\]
+$$
 
 Different architectures use different positional mechanisms, such as sinusoidal encoding, learned positional embeddings, and Rotary Positional Embeddings (RoPE).
 
@@ -79,17 +79,17 @@ Self-Attention generates contextual representations by allowing each token to at
 
 For an input embedding matrix X, three representations are generated:
 
-\[
-Q=XW_Q
-\]
+$$
+Q = XW_Q
+$$
 
-\[
-K=XW_K
-\]
+$$
+K = XW_K
+$$
 
-\[
-V=XW_V
-\]
+$$
+V = XW_V
+$$
 
 - Query (Q): Represents what information a token is looking for.
 - Key (K): Represents what information a token offers.
@@ -97,10 +97,9 @@ V=XW_V
 
 Attention scores are calculated using Query-Key similarity:
 
-\[
-Attention(Q,K,V)=
-Softmax\left(\frac{QK^T}{\sqrt{d_k}}\right)V
-\]
+$$
+\text{Attention}(Q, K, V) = \text{Softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
+$$
 
 The attention weights determine how much information each token receives from other tokens.
 
@@ -116,9 +115,9 @@ Different heads can learn different contextual relationships and attend to diffe
 
 Their outputs are concatenated and passed through an output projection:
 
-\[
-MHA(Q,K,V)=Concat(head_1,\ldots,head_h)W_O
-\]
+$$
+\text{MHA}(Q, K, V) = \text{Concat}(\text{head}_1, \ldots, \text{head}_h)W_O
+$$
 
 ### 3.3 Feed-Forward Neural Network
 
@@ -126,9 +125,9 @@ The attention output is passed through a position-wise Feed-Forward Network.
 
 A typical FFN consists of two linear transformations with a nonlinear activation function:
 
-\[
-FFN(x)=W_2\sigma(W_1x+b_1)+b_2
-\]
+$$
+\text{FFN}(x) = W_2\sigma(W_1 x + b_1) + b_2
+$$
 
 It processes each token's representation independently and helps the model learn more complex feature transformations.
 
@@ -136,9 +135,9 @@ It processes each token's representation independently and helps the model learn
 
 Residual connections allow the original representation to bypass a sublayer:
 
-\[
-y=x+Sublayer(x)
-\]
+$$
+y = x + \text{Sublayer}(x)
+$$
 
 Layer Normalization normalizes the features of each token representation using its mean and variance, followed by learnable scale and shift parameters.
 
@@ -156,10 +155,9 @@ An autoregressive model predicts the next token using previously available token
 
 The joint probability of a sequence is factorized as:
 
-\[
-P(x_1,\ldots,x_n)=
-\prod_{t=1}^{n}P(x_t|x_1,\ldots,x_{t-1})
-\]
+$$
+P(x_1, \ldots, x_n) = \prod_{t=1}^{n} P(x_t \mid x_1, \ldots, x_{t-1})
+$$
 
 This is the fundamental objective behind GPT-style causal language models.
 
@@ -219,10 +217,9 @@ The input and target sequences are shifted by one token.
 
 The model generates logits at every sequence position. These logits are compared against the corresponding target tokens using Cross-Entropy Loss.
 
-\[
-L=-\frac{1}{T}\sum_{t=1}^{T}
-\log P(x_{t+1}|x_{\leq t})
-\]
+$$
+L = -\frac{1}{T} \sum_{t=1}^{T} \log P(x_{t+1} \mid x_{\leq t})
+$$
 
 ### Backpropagation and Optimization
 
@@ -233,9 +230,9 @@ The training process follows:
 3. Backpropagation: Gradients of the loss with respect to model parameters are calculated.
 4. Optimizer Update: Parameters are updated to minimize the loss.
 
-\[
-\theta_{new}=\theta_{old}-\eta\nabla_\theta L
-\]
+$$
+\theta_{\text{new}} = \theta_{\text{old}} - \eta \nabla_\theta L
+$$
 
 Backpropagation calculates gradients; the optimizer uses these gradients to update model parameters.
 
@@ -271,15 +268,15 @@ Continue until stopping condition
 
 The final contextual representation is passed through a linear projection to generate vocabulary-sized logits.
 
-\[
-logits=h_tW^T+b
-\]
+$$
+\text{logits} = h_t W^T + b
+$$
 
 Softmax converts these raw scores into a probability distribution:
 
-\[
-P(x_{t+1})=Softmax(logits)
-\]
+$$
+P(x_{t+1}) = \text{Softmax}(\text{logits})
+$$
 
 The probabilities sum to 1.
 
