@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Large data, models, and vector DB local storage
+data/raw/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+chroma_db/
+qdrant_storage/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Unstarted modules (remove/uncomment a line when you start that module)
+01-ai-engineering/AI-02-working-with-llm-apis/
+01-ai-engineering/AI-03-prompt-engineering/
+01-ai-engineering/AI-04-rag/
+01-ai-engineering/AI-05-llm-evaluations/
+01-ai-engineering/AI-06-ai-security/
+01-ai-engineering/AI-07-ai-agents/
+01-ai-engineering/AI-08-context-engineering-and-memory/
+01-ai-engineering/AI-09-agent-evaluation-and-security/
+01-ai-engineering/AI-10-llmops-and-system-design/
+01-ai-engineering/AI-11-managed-ai-platforms/
+01-ai-engineering/AI-12-multimodal-101/
+01-ai-engineering/AI-13-fine-tuning/
+02-software-engineering/SWE-02-backend-depth/
+02-software-engineering/SWE-03-design-principles/
+02-software-engineering/SWE-04-system-design/
+02-software-engineering/SWE-05-deployment-and-operations/
+03-projects/PRJ-01-portfolio-projects/
+03-projects/PRJ-02-interview-prep/
