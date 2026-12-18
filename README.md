@@ -22,9 +22,9 @@ AIJourney/
 | Track | Modules | Covered | Total |
 |---|---:|---:|---:|
 | **AI Engineering (`A01`–`A96`)** | 13 | 3 | 96 |
-| **Software Engineering (`S01`–`S42`)** | 5 | 1 | 42 |
+| **Software Engineering (`S01`–`S42`)** | 5 | 2 | 42 |
 | **Projects & Interview Prep (`P01`–`P18`)** | 2 | 0 | 18 |
-| **Total** | **20** | **4** | **156** |
+| **Total** | **20** | **5** | **156** |
 
 Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 
@@ -242,7 +242,7 @@ Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 | ID | Ref | Topic | Status | Notes & Code |
 |---|---|---|---|---|
 | `S01` | `M0.5` | Git workflow, branching and pull requests | ✅ Covered | [git_notes.md](02-software-engineering/SWE-01-engineering-practices/S01-git-workflow/git_notes.md) |
-| `S02` | `M0.1` | Project structure, dependency management and configuration | ⬜ Planned | — |
+| `S02` | `M0.1` | Project structure, dependency management and configuration | ✅ Covered | [S02-Python-Project-Structure-Dependency-Managem.md](02-software-engineering/SWE-01-engineering-practices/S02-project_structure_dependency_management_and_configuration/S02-Python-Project-Structure-Dependency-Managem.md) · [hands_on.ipynb](02-software-engineering/SWE-01-engineering-practices/S02-project_structure_dependency_management_and_configuration/hands_on.ipynb) |
 | `S03` | `M0.1` | Testing with pytest: unit tests, fixtures and mocking | ⬜ Planned | — |
 | `S04` | `M0.1` | Type hints, linting, formatting and pre-commit hooks | ⬜ Planned | — |
 | `S05` | `M0.1` | Async Python and concurrency in practice | ⬜ Planned | — |
