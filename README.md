@@ -21,10 +21,10 @@ AIJourney/
 
 | Track | Modules | Covered | Total |
 |---|---:|---:|---:|
-| **AI Engineering (`A01`–`A96`)** | 13 | 3 | 96 |
+| **AI Engineering (`A01`–`A96`)** | 13 | 2 | 96 |
 | **Software Engineering (`S01`–`S42`)** | 5 | 2 | 42 |
 | **Projects & Interview Prep (`P01`–`P18`)** | 2 | 0 | 18 |
-| **Total** | **20** | **5** | **156** |
+| **Total** | **20** | **4** | **156** |
 
 Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 
@@ -37,11 +37,11 @@ Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 
 | ID | Ref | Topic | Status | Notes & Code |
 |---|---|---|---|---|
-| `A01` | `M1.1` | What an LLM Actually Is | ✅ Covered | [LLM_basics.md](01-ai-engineering/AI-01-llm-101/A01-A03-llm-and-transformers/LLM_basics.md) |
-| `A02` | `M1.2` | Tokenization: tokens, token IDs, cost and latency | ✅ Covered | [transformer-01.ipynb](01-ai-engineering/AI-01-llm-101/A01-A03-llm-and-transformers/transformer-01.ipynb) |
-| `A03` | `M1.3` | Inside an LLM: Embeddings, Attention & Transformers | ✅ Covered | [LLM_basics.md](01-ai-engineering/AI-01-llm-101/A01-A03-llm-and-transformers/LLM_basics.md) · [Transformer-2.ipynb](01-ai-engineering/AI-01-llm-101/A01-A03-llm-and-transformers/Transformer-2.ipynb) |
+| `A01` | `M1.1` | What an LLM Actually Is | ✅ Covered | [LLM_basics.md](01-ai-engineering/AI-01-llm-101/A01-llm/LLM_basics.md) · [transformer-01.ipynb](01-ai-engineering/AI-01-llm-101/A01-llm/transformer-01.ipynb) · [Transformer-2.ipynb](01-ai-engineering/AI-01-llm-101/A01-llm/Transformer-2.ipynb) |
+| `A02` | `M1.2` | Tokenization: tokens, token IDs, cost and latency | ✅ Covered | [tokens.md](01-ai-engineering/AI-01-llm-101/A02-tokenization/tokens.md) · [tokens.ipynb](01-ai-engineering/AI-01-llm-101/A02-tokenization/tokens.ipynb) |
+| `A03` | `M1.3` | Inside an LLM: Embeddings, Attention & Transformers | ⬜ Planned | — |
 | `A04` | `M1.4` | How LLMs Learn: Pretraining and Post-Training (SFT, RLHF, RLAIF) | ⬜ Planned | — |
-| `A05` | `M1.5` | How LLM Inference Works: Prefill, Decode, TTFT and KV Caching | 🟨 In Progress | [Transformer-2.ipynb](01-ai-engineering/AI-01-llm-101/A01-A03-llm-and-transformers/Transformer-2.ipynb) |
+| `A05` | `M1.5` | How LLM Inference Works: Prefill, Decode, TTFT and KV Caching | ⬜ Planned | — |
 | `A06` | `M1.6–M1.7` | Sampling Parameters, Output Limits & Reasoning Models | ⬜ Planned | — |
 | `A07` | `M1.8–M1.9` | Context Windows, Capabilities & Failure Modes | ⬜ Planned | — |
 | `A08` | `M1.10` | Understanding the Model Landscape (Open vs. Closed & Licensing) | ⬜ Planned | — |
