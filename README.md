@@ -21,10 +21,10 @@ AIJourney/
 
 | Track | Modules | Covered | Total |
 |---|---:|---:|---:|
-| **AI Engineering (`A01`–`A96`)** | 13 | 3 | 96 |
+| **AI Engineering (`A01`–`A96`)** | 13 | 4 | 96 |
 | **Software Engineering (`S01`–`S42`)** | 5 | 2 | 42 |
 | **Projects & Interview Prep (`P01`–`P18`)** | 2 | 0 | 18 |
-| **Total** | **20** | **5** | **156** |
+| **Total** | **20** | **6** | **156** |
 
 Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 
@@ -40,7 +40,7 @@ Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 | `A01` | `M1.1` | What an LLM Actually Is | ✅ Covered | [LLM_basics.md](01-ai-engineering/AI-01-llm-101/A01-llm/LLM_basics.md) · [transformer-01.ipynb](01-ai-engineering/AI-01-llm-101/A01-llm/transformer-01.ipynb) · [Transformer-2.ipynb](01-ai-engineering/AI-01-llm-101/A01-llm/Transformer-2.ipynb) |
 | `A02` | `M1.2` | Tokenization: tokens, token IDs, cost and latency | ✅ Covered | [tokens.md](01-ai-engineering/AI-01-llm-101/A02-tokenization/tokens.md) · [tokens.ipynb](01-ai-engineering/AI-01-llm-101/A02-tokenization/tokens.ipynb) |
 | `A03` | `M1.3` | Inside an LLM: Embeddings, Attention & Transformers | ✅ Covered | [embedding-attention-MoE.md](01-ai-engineering/AI-01-llm-101/A03-embedding-attention-n-MoE/embedding-attention-MoE.md) · [Dense-vs-MoE.png](01-ai-engineering/AI-01-llm-101/A03-embedding-attention-n-MoE/Dense-vs-MoE.png) |
-| `A04` | `M1.4` | How LLMs Learn: Pretraining and Post-Training (SFT, RLHF, RLAIF) | ⬜ Planned | — |
+| `A04` | `M1.4` | How LLMs Learn: Pretraining and Post-Training (SFT, RLHF, RLAIF) | ✅ Covered | [How_llms_learn_notes.md](01-ai-engineering/AI-01-llm-101/A04-pretraining-n-posttraining/How_llms_learn_notes.md) |
 | `A05` | `M1.5` | How LLM Inference Works: Prefill, Decode, TTFT and KV Caching | ⬜ Planned | — |
 | `A06` | `M1.6–M1.7` | Sampling Parameters, Output Limits & Reasoning Models | ⬜ Planned | — |
 | `A07` | `M1.8–M1.9` | Context Windows, Capabilities & Failure Modes | ⬜ Planned | — |
