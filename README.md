@@ -22,9 +22,9 @@ AIJourney/
 | Track | Modules | Covered | Total |
 |---|---:|---:|---:|
 | **AI Engineering (`A01`–`A96`)** | 13 | 4 | 96 |
-| **Software Engineering (`S01`–`S42`)** | 5 | 3 | 42 |
+| **Software Engineering (`S01`–`S42`)** | 5 | 4 | 42 |
 | **Projects & Interview Prep (`P01`–`P18`)** | 2 | 0 | 18 |
-| **Total** | **20** | **7** | **156** |
+| **Total** | **20** | **8** | **156** |
 
 Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 
@@ -243,7 +243,7 @@ Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 |---|---|---|---|---|
 | `S01` | `M0.5` | Git workflow, branching and pull requests | ✅ Covered | [git_notes.md](02-software-engineering/SWE-01-engineering-practices/S01-git-workflow/git_notes.md) |
 | `S02` | `M0.1` | Project structure, dependency management and configuration | ✅ Covered | [S02-Python-Project-Structure-Dependency-Managem.md](02-software-engineering/SWE-01-engineering-practices/S02-project_structure_dependency_management_and_configuration/S02-Python-Project-Structure-Dependency-Managem.md) · [hands_on.ipynb](02-software-engineering/SWE-01-engineering-practices/S02-project_structure_dependency_management_and_configuration/hands_on.ipynb) |
-| `S03` | `M0.1` | Testing with pytest: unit tests, fixtures and mocking | ⬜ Planned | — |
+| `S03` | `M0.1` | Testing with pytest: unit tests, fixtures and mocking | ✅ Covered | [s03_testing_with_pytest_notes.md](02-software-engineering/SWE-01-engineering-practices/S03-Testing_using_pytest/s03_testing_with_pytest_notes.md) · [handson/](02-software-engineering/SWE-01-engineering-practices/S03-Testing_using_pytest/handson/) |
 | `S04` | `M0.1` | Type hints, linting, formatting and pre-commit hooks | ⬜ Planned | — |
 | `S05` | `M0.1` | Async Python and concurrency in practice | ✅ Covered | [s05_async_python_concurrency.md](02-software-engineering/SWE-01-engineering-practices/S05-Async_python/s05_async_python_concurrency.md) · [async.ipynb](02-software-engineering/SWE-01-engineering-practices/S05-Async_python/async.ipynb) |
 | `S06` | `M0.6` | AI-Assisted Software Development | ⬜ Planned | — |
