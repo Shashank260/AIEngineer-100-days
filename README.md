@@ -21,10 +21,10 @@ AIJourney/
 
 | Track | Modules | Covered | Total |
 |---|---:|---:|---:|
-| **AI Engineering (`A01`–`A96`)** | 13 | 4 | 96 |
+| **AI Engineering (`A01`–`A96`)** | 13 | 5 | 96 |
 | **Software Engineering (`S01`–`S42`)** | 5 | 4 | 42 |
 | **Projects & Interview Prep (`P01`–`P18`)** | 2 | 0 | 18 |
-| **Total** | **20** | **8** | **156** |
+| **Total** | **20** | **9** | **156** |
 
 Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 
@@ -54,7 +54,7 @@ Status key: `✅ Covered` · `🟨 In Progress` · `⬜ Planned`
 
 | ID | Ref | Topic | Status | Notes & Code |
 |---|---|---|---|---|
-| `A10` | `M2.1–M2.2` | API Calls, Conversation State & Streaming Responses | ⬜ Planned | — |
+| `A10` | `M2.1–M2.2` | API Calls, Conversation State & Streaming Responses | ✅ Covered | [working_with_llms.md](01-ai-engineering/AI-02-working-with-llm-apis/A10-working-with-llm-apis/working_with_llms.md) · [work_with_api.ipynb](01-ai-engineering/AI-02-working-with-llm-apis/A10-working-with-llm-apis/work_with_api.ipynb) |
 | `A11` | `M2.3` | LangChain Fundamentals & Local Open-Source LLMs (Ollama / Quantization) | ⬜ Planned | — |
 | `A12` | `M2.4` | Structured Outputs: Pydantic Schemas, Validation & Repair | ⬜ Planned | — |
 | `A13` | `M2.5–M2.6` | Function / Tool Calling, Good Tool Design & Execution Loops | ⬜ Planned | — |

@@ -47,7 +47,7 @@ Thumbs.db
 *.swp
 
 # Unstarted modules (remove/uncomment a line when you start that module)
-01-ai-engineering/AI-02-working-with-llm-apis/
+# 01-ai-engineering/AI-02-working-with-llm-apis/
 01-ai-engineering/AI-03-prompt-engineering/
 01-ai-engineering/AI-04-rag/
 01-ai-engineering/AI-05-llm-evaluations/
